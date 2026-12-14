@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f5f7">
+  <title>แก้ไขคู่มือกองถ่าย</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="editor.css">
+  <link rel="stylesheet" href="production-ui.css">
+  <script defer src="stage-settings.js"></script>
+  <script defer src="catalog-state.js"></script>
+  <script defer src="guide-state.js"></script>
+  <script defer src="guide-editor.js"></script>
+</head>
+<body>
+  <main class="shell guide-editor">
+    <a class="button" href="./">กลับคู่มือกองถ่าย</a>
+    <h1>แก้ไขคู่มือกองถ่าย</h1>
+    <p>แก้สถานที่ ช็อต จัดแสง และเอกสารได้จากหน้านี้ ทุกคนที่เปิดคู่มือจะเห็นข้อมูลล่าสุด</p>
+    <p id="status" role="status" aria-live="polite">กำลังโหลดข้อมูล</p>
+    <div id="edit-controls" hidden>
+      <div class="record-tools" aria-label="เพิ่มรายการ">
+        <button class="button" data-add="place" type="button">＋ โลเคชัน</button>
+        <button class="button" data-add="shot" type="button">＋ ช็อต</button>
+        <button class="button" data-add="doc" type="button">＋ เอกสาร</button>
+      </div>
+      <div class="editor-selects">
+        <label class="field">หมวด<select id="category"></select></label>
+        <label class="field">รายการ<select id="record"></select></label>
+      </div>
+      <form id="edit-form">
+        <p id="record-visibility" class="record-visibility" hidden></p>
+        <div id="edit-fields"></div>
+        <div class="editor-actions">
+          <button class="button primary" id="save" type="submit">บันทึกการแก้ไข</button>
+          <button class="button" id="load-current" type="button">โหลดข้อมูลล่าสุด</button>
+          <button class="button record-remove" id="hide-record" type="button" hidden></button>
+        </div>
+      </form>
+    </div>
+  </main>
+</body>
+</html>

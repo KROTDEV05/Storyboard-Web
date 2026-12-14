@@ -1,0 +1,11 @@
+Lighting-only environment captures. The visible Bangkok sets are modeled separately.
+Urban Courtyard 02 (Sergej Majboroda), https://polyhaven.com/a/urban_courtyard_02
+Modern Evening Street (Grzegorz Wronkowski), https://polyhaven.com/a/modern_evening_street
+Night Bridge (Sergej Majboroda), https://polyhaven.com/a/night_bridge
+Brown Photostudio 02, https://polyhaven.com/a/brown_photostudio_02
+CC0 1.0, https://polyhaven.com/license
+Adaptations: resampled linear radiance, normalized illumination and encoded compact RGBE probes.
+Area-light lookup texture tables and uniforms from Three.js r187 (see ../three-LICENSE.txt).
+https://github.com/mrdoob/three.js/tree/r187/examples/jsm/lights
+LTC approximation by Eric Heitz, Jonathan Dupuy, Stephen Hill and David Neubelt.
+https://github.com/selfshadow/ltc_code

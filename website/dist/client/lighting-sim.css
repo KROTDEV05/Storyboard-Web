@@ -1,0 +1,180 @@
+.msim {
+  --msim-ink: #14233a;
+  --msim-muted: #4c5d74;
+  --msim-fill-ui: #eff4fb;
+  --msim-line: #d9e4f2;
+  --msim-key-color: #9b4c14;
+  --msim-fill-color: #17699e;
+  --msim-rim-color: #7d4caa;
+  margin-block: 12px;
+  border: 1px solid var(--msim-line);
+  border-radius: 17px;
+  background: #fff;
+  color: var(--msim-ink);
+  min-width: 0;
+}
+.msim :where(button,input,summary):focus-visible { outline: 3px solid #2064b8; outline-offset: 2px; }
+.msim .msim-head {
+  display: grid;
+  grid-template-columns: 42px minmax(0,1fr) auto;
+  align-items: center;
+  gap: 10px;
+  list-style: none;
+  padding: 11px 13px;
+}
+.msim .msim-head::-webkit-details-marker { display: none; }
+.msim .msim-head-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  aspect-ratio: 1;
+  border-radius: 12px;
+  background: #e8f1ff;
+  color: #125fbc;
+  font-size: 23px;
+  line-height: 1;
+}
+.msim .msim-head strong { display: block; font-size: 1rem; }
+.msim .msim-head small { display: block; font-size: .875rem; color: var(--msim-muted); font-weight: 500; }
+.msim .msim-arr {
+  width: 9px;
+  height: 9px;
+  margin-inline: 6px;
+  border: solid #466184;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+.msim[open] .msim-arr { transform: translateY(2px) rotate(225deg); }
+.msim > .msim-content {
+  display: grid;
+  gap: 12px;
+  padding: 0 12px 13px;
+  min-width: 0;
+}
+.msim .msim-segment {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 3px;
+  border: 1px solid var(--msim-line);
+  background: var(--msim-fill-ui);
+  padding: 3px;
+  border-radius: 12px;
+}
+.msim :where(.msim-segment,.msim-switches) button {
+  display: grid;
+  align-content: center;
+  min-height: 44px;
+  padding: 5px 8px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--msim-muted);
+  font-size: .875rem;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+}
+.msim .msim-segment button[aria-pressed="true"] {
+  background: #fff;
+  color: #104f9f;
+  box-shadow: 0 1px 4px #284c7e29;
+}
+.msim .msim-figure { margin: 0; min-width: 0; }
+.msim .msim-figure canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 560 / 344;
+  border-radius: 11px;
+  background: #142237;
+}
+.msim .msim-figure figcaption, .msim .msim-note {
+  font-size: .875rem;
+  line-height: 1.42;
+  color: var(--msim-muted);
+}
+.msim .msim-figure figcaption { margin: 7px 0 0; }
+.msim .msim-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0 1px;
+  color: var(--msim-muted);
+  font-size: .875rem;
+}
+.msim .msim-legend li { display: inline-flex; align-items: center; gap: 5px; }
+.msim .msim-legend b {
+  display: grid;
+  justify-items: center;
+  align-items: center;
+  width: 21px;
+  height: 21px;
+  border-radius: 50%;
+  background: var(--msim-tint);
+  color: var(--msim-accent);
+  font-size: .8rem;
+}
+.msim .msim-key { --msim-accent: var(--msim-key-color); --msim-tint: #f9e8d4; }
+.msim .msim-fill { --msim-accent: var(--msim-fill-color); --msim-tint: #e4f1fa; }
+.msim .msim-rim { --msim-accent: var(--msim-rim-color); --msim-tint: #f3e9ff; }
+.msim .msim-camera { --msim-accent: #3f5a7e; --msim-tint: #e7effa; }
+.msim .msim-switches { display: flex; gap: 6px; flex-wrap: wrap; }
+.msim .msim-switches button {
+  border: 1px solid var(--msim-line);
+  color: #1b537d;
+  background: var(--msim-fill-ui);
+  padding-inline: 11px;
+}
+.msim .msim-sliders {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 8px;
+}
+.msim .msim-slider {
+  display: block;
+  min-width: 0;
+  padding: 7px 9px 2px;
+  border: 1px solid var(--msim-line);
+  border-radius: 11px;
+  background: #f8faff;
+  color: var(--msim-ink);
+  font-size: .875rem;
+  font-weight: 700;
+}
+.msim .msim-slider span {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 2px 4px;
+}
+.msim .msim-slider output {
+  color: var(--msim-accent);
+  font-weight: 740;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.msim .msim-slider input {
+  display: block;
+  width: 100%;
+  min-height: 40px;
+  margin: 0;
+  accent-color: var(--msim-accent);
+  cursor: pointer;
+}
+.msim .msim-angles {
+  background: var(--msim-fill-ui);
+  border: 1px solid var(--msim-line);
+  border-radius: 11px;
+}
+.msim .msim-angles summary { font-size: .9rem; }
+.msim .msim-angles p { margin: 0 0 8px; font-size: .875rem; color: var(--msim-muted); }
+@media (max-width: 395px) {
+  .msim > .msim-content { padding-inline: 8px; }
+  .msim .msim-slider { padding-inline: 7px; }
+  .msim .msim-slider span { font-size: .875rem; }
+}
+@media (forced-colors: active) { .msim .msim-segment button[aria-pressed="true"] { outline: 2px solid ButtonText; } }

@@ -1,0 +1,9 @@
+Architectural surface scans from Poly Haven. All listed scans were released under CC0. https://polyhaven.com/license
+wall | https://polyhaven.com/a/plastered_wall_03
+weather | https://polyhaven.com/a/worn_plaster_wall
+asphalt | https://polyhaven.com/a/asphalt_04
+paving | https://polyhaven.com/a/concrete_pavement
+wood | https://polyhaven.com/a/wood_planks
+cloth | https://polyhaven.com/a/fabric_pattern_05
+Derivatives were resampled to WebP. Albedo and contrast were adjusted for the fictional sets. Separate gloss roughness and tangent-space normal maps retain spatial response to lighting. The mural is derived from shot 04A of this project's storyboard.
+riverfront.webp contains a cropped, sky-masked derivative of Waterfront pavilions Rama VIII Park by Phoebus 28, CC BY-SA 4.0. This derivative is distributed under the same license. Source https://commons.wikimedia.org/wiki/File:Waterfront_pavilions_Rama_VIII_Park.jpg. License https://creativecommons.org/licenses/by-sa/4.0/. night-towers.webp is a masked distant skyline crop from the project's own 11C storyboard.

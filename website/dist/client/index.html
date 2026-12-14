@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f5f7">
+<title>เมืองนางฟ้า · คิวถ่ายเมืองนางฟ้า</title>
+<meta name="description" content="พิกัด ภาพอ้างอิง และคิวถ่าย MV เมืองนางฟ้า สำหรับย่านพระอาทิตย์ ตลาดน้อย และสะพานพระราม 8">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="production-ui.css">
+<link rel="stylesheet" href="lighting-sim.css">
+<link rel="stylesheet" href="stage-ui.css">
+<link rel="stylesheet" href="notebook.css">
+<script defer src="stage-settings.js"></script>
+<script defer src="catalog-state.js"></script>
+<script defer src="stage-ui.js"></script>
+<script defer src="lighting-sim.js"></script>
+<script defer src="notebook.js"></script>
+<script defer src="icons.js"></script>
+<script defer src="app.js"></script>
+<script defer src="guide-state.js"></script>
+<script defer src="guide-start.js"></script>
+</head>
+<body>
+<header class="mast"><div class="shell mast-inner"><a class="brand" href="#locations"><span class="brand-symbol" data-icon="film"></span><span class="brand-name"><span id="guide-name">เมืองนางฟ้า</span><small id="guide-tagline">คู่มือกองถ่ายพระนคร</small></span></a><div class="actions"><a class="movie-link" href="https://youtu.be/i3kaYb8nOFk" target="_blank" rel="noopener"><span data-icon="circle-play"></span><span id="guide-duration">ดูคลิป 3:09</span></a><a class="button primary" href="edit.html">แก้ไขข้อมูล</a></div></div></header>
+<main>
+  <div class="nav-wrap">
+    <nav class="shell nav" aria-label="เมนูหลัก">
+      <a href="#locations" data-view="locations"><span data-icon="location-dot"></span>โลเคชัน</a><a href="#timeline" data-view="timeline"><span data-icon="list-check"></span>ลำดับในคลิป</a><a href="#story" data-view="story"><span data-icon="images"></span>สตอรี่บอร์ด</a><a href="#docs" data-view="docs"><span data-icon="folder-open"></span>เอกสาร</a><a href="#notebook" data-view="notebook"><span data-icon="file-lines"></span>สมุดกองถ่าย</a>
+    </nav>
+  </div>
+  <p class="shell reference-missing" id="guide-notice" hidden>ฐานข้อมูลยังเชื่อมต่อไม่ได้ ขณะนี้กำลังแสดงข้อมูลต้นฉบับ</p>
+  <div class="shell workspace" id="screen"></div>
+</main>
+<footer class="shell foot"><span>เมืองนางฟ้า — ฉากบังหน้า</span><a href="https://publicspace.bangkok.go.th/Home/Filming" target="_blank" rel="noopener">ขอใช้พื้นที่ถ่ายทำ กทม.</a><a class="credits" href="https://fontawesome.com/license/free" target="_blank" rel="noopener">Font Awesome Free · CC BY 4.0</a></footer>
+<dialog id="photo" aria-labelledby="photo-title"><form method="dialog" class="photo-head"><h2 id="photo-title">ภาพอ้างอิง</h2><button class="button" aria-label="ปิดภาพ"><span data-icon="xmark"></span>ปิด</button></form><img id="photo-image" alt=""></dialog>
+<dialog id="action-sheet" aria-labelledby="sheet-title"><div class="sheet-inner"><form method="dialog" class="photo-head"><h2 id="sheet-title">รายละเอียด</h2><button class="button" aria-label="ปิดรายละเอียด"><span data-icon="xmark"></span>ปิด</button></form><div id="sheet-body"></div></div></dialog>
+<noscript><p class="shell">เปิด JavaScript เพื่อใช้ตัวเลือกโลเคชัน ตารางช็อต และภาพอ้างอิง</p></noscript>
+</body>
+</html>

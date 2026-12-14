@@ -1,0 +1,3 @@
+# Local edits and SQLite journal files
+/storyboard.sqlite
+/storyboard.sqlite-*

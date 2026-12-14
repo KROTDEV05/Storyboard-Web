@@ -1,0 +1,8 @@
+The shirts, trousers and shoes are adapted from MakeHuman Community system garments:
+male_casualsuit03, female_casualsuit01, female_elegantsuit01, shoes04 and shoes05.
+The exposed arms/upper chest, clothing fit targets, and skeletal weights use the corresponding MakeHuman HM08 base mesh, asian-male-young and asian-female-young morphs, skin maps, default rig and default_weights.mhw. Source geometry, maps, weights and morphs are released under CC0 1.0 Universal.
+Sources:
+https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html
+https://github.com/makehumancommunity/makehuman/tree/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data
+https://creativecommons.org/publicdomain/zero/1.0/
+Adapted for this production simulator by fitting garments to its cast, retargeting and compressing the rig weights, tinting and baking fabric maps, and posing the clothes and limb geometry per shot.
